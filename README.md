@@ -16,7 +16,7 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 
 - **NautiCal Blue:** helps choose sites for marine habitat restoration.
 - **Chandrayaan-2 image registration:** lining up lunar images taken by different instruments.
-- **Exam Desk:** a marks tracker, question bank and mock papers for my own semester exams. [Repo](https://github.com/guruPrasath4707/exam-desk)
+- **Exam Desk:** a marks tracker and study material library for my own semester exams, built with FastAPI. A question bank and mock papers come next. [Repo](https://github.com/guruPrasath4707/exam-desk)
 
 NautiCal Blue and the Chandrayaan-2 work are in private repos. Email me if you'd like to know more.
 
