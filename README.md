@@ -1,4 +1,4 @@
-# Guru Prasath N
+![Guru Prasath N. Sea floors, lunar images and web apps.](assets/banner.png)
 
 CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I build websites and web apps for clubs and local businesses.
 
@@ -10,7 +10,7 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 | --- | --- | --- |
 | **Interval Coach for Hevy** | Times run intervals and planks out loud, then saves the workout to Hevy. Works offline. | [Live](https://interval-coach-hevy.vercel.app) · [Code](https://github.com/guruPrasath4707/interval-coach-hevy) |
 | **INNOV8 Club platform** | Website and registration for a student club at SRMIST Ramapuram. | [Live](https://innov8-club.vercel.app) |
-| **Pathlight** | Career exploration and learning planner for students. A prototype, still growing. | [Code](https://github.com/guruPrasath4707/FireStarter4) |
+| **Pathlight** | Career exploration and learning planner for students. A prototype, still growing. | [Code](https://github.com/guruPrasath4707/pathlight) |
 
 ## Working on
 
@@ -19,6 +19,13 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 - **Exam Desk:** a marks tracker, question bank and mock papers for my own semester exams. [Repo](https://github.com/guruPrasath4707/exam-desk)
 
 NautiCal Blue and the Chandrayaan-2 work are in private repos. Email me if you'd like to know more.
+
+## My last six months
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img alt="3D calendar of my GitHub contributions, with yearly total, longest streak and busiest day" src="assets/contributions-light.svg" width="100%">
+</picture>
 
 ## What I work with
 
