@@ -20,7 +20,7 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 
 NautiCal Blue and the Chandrayaan-2 work are in private repos. Email me if you'd like to know more.
 
-## My last six months
+## My last year on GitHub
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
