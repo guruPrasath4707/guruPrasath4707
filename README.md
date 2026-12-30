@@ -1,16 +1,31 @@
-## Hi there 👋
+# Guru Prasath N
 
-<!--
-**guruPrasath4707/guruPrasath4707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I build websites and web apps for clubs and local businesses.
 
-Here are some ideas to get you started:
+[Portfolio](https://guru-prasath-n.vercel.app) · [LinkedIn](https://www.linkedin.com/in/guruprasath-n/) · [LeetCode](https://leetcode.com/u/GuruPrasath-N-4707/) · [Email](mailto:gurunagarajan2007@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Try these
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Interval Coach for Hevy** | Times run intervals and planks out loud, then saves the workout to Hevy. Works offline. | [Live](https://interval-coach-hevy.vercel.app) · [Code](https://github.com/guruPrasath4707/interval-coach-hevy) |
+| **INNOV8 Club platform** | Website and registration for a student club at SRMIST Ramapuram. | [Live](https://innov8-club.vercel.app) |
+| **Pathlight** | Career exploration and learning planner for students. A prototype, still growing. | [Code](https://github.com/guruPrasath4707/FireStarter4) |
+
+## Working on
+
+- **NautiCal Blue:** helps choose sites for marine habitat restoration.
+- **Chandrayaan-2 image registration:** lining up lunar images taken by different instruments.
+- **Exam Desk:** a marks tracker, question bank and mock papers for my own semester exams. [Repo](https://github.com/guruPrasath4707/exam-desk)
+
+NautiCal Blue and the Chandrayaan-2 work are in private repos. Email me if you'd like to know more.
+
+## What I work with
+
+Python · FastAPI · SQL · Git · Blender · SEO
+
+## Along the way
+
+- Top 50 Finalist, Ideatex, Session Zero 2026 (Team AXILLA)
+- VMedithon 3.0, VIT Chennai (Team ENMA)
+- Gaming Technology Co-Lead, INNOV8 Club
