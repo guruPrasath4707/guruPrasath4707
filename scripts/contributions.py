@@ -23,12 +23,16 @@ THEMES = {
         "ramp": ["#e6ebf0", "#a9dfdc", "#55b9b8", "#1b8790", "#0b4f61"],
     },
 }
-QUERY = """query($login:String!){user(login:$login){contributionsCollection{
+QUERY = """query($login:String!,$to:DateTime){user(login:$login){contributionsCollection(to:$to){
 contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
 
 
 def fetch(login):
-    body = json.dumps({"query": QUERY, "variables": {"login": login}}).encode()
+    # GitHub files commits under the author's local date, so in India a new day
+    # starts 5.5 hours before UTC midnight. Ask up to the end of that day.
+    india = dt.timezone(dt.timedelta(hours=5, minutes=30))
+    to = f"{dt.datetime.now(india):%Y-%m-%d}T23:59:59Z"
+    body = json.dumps({"query": QUERY, "variables": {"login": login, "to": to}}).encode()
     request = urllib.request.Request(
         "https://api.github.com/graphql", data=body,
         headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"},
