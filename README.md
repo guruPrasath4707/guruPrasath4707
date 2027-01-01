@@ -8,7 +8,7 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **Interval Coach for Hevy** | Times run intervals and planks out loud, then saves the workout to Hevy. Works offline. | [Live](https://interval-coach-hevy.vercel.app) · [Code](https://github.com/guruPrasath4707/interval-coach-hevy) |
+| **NautiCal Blue demo** | Narrows 1,036 squares of the Gulf of Mannar to 6 places worth sending a diver to. | [Code](https://github.com/guruPrasath4707/nautical-blue-demo) |
 | **INNOV8 Club platform** | Website and registration for a student club at SRMIST Ramapuram. | [Live](https://innov8-club.vercel.app) |
 | **Pathlight** | Career exploration and learning planner for students. A prototype, still growing. | [Code](https://github.com/guruPrasath4707/pathlight) |
 
@@ -18,7 +18,7 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 - **Chandrayaan-2 image registration:** lining up lunar images taken by different instruments.
 - **Exam Desk:** a marks tracker and study material library for my own semester exams, built with FastAPI. A question bank and mock papers come next. [Repo](https://github.com/guruPrasath4707/exam-desk)
 
-NautiCal Blue and the Chandrayaan-2 work are in private repos. Email me if you'd like to know more.
+The full NautiCal Blue project and the Chandrayaan-2 work are in private repos. Email me if you'd like to know more.
 
 ## My last year on GitHub
 
