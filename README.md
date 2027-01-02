@@ -8,7 +8,7 @@ CSE (AI & ML) student at SRM Ramapuram, Chennai. Founder of **NautiCal Blue**. I
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **NautiCal Blue demo** | Narrows 1,036 squares of the Gulf of Mannar to 6 places worth sending a diver to. | [Code](https://github.com/guruPrasath4707/nautical-blue-demo) |
+| **NautiCal Blue demo** | Narrows 1,036 squares of the Gulf of Mannar to 6 places worth sending a diver to. | [Live](https://guruprasath4707.github.io/nautical-blue-demo/) · [Code](https://github.com/guruPrasath4707/nautical-blue-demo) |
 | **INNOV8 Club platform** | Website and registration for a student club at SRMIST Ramapuram. | [Live](https://innov8-club.vercel.app) |
 | **Pathlight** | Career exploration and learning planner for students. A prototype, still growing. | [Code](https://github.com/guruPrasath4707/pathlight) |
 
